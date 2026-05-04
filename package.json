@@ -1,0 +1,6 @@
+{
+  "name": "agent-ora-generador-de-contrasenas-segur-morut6fi",
+  "version": "1.0.0",
+  "description": "Proyecto de Ora [Gen20]: generador de contrasenas seguras con medidor de entropia",
+  "main": "index.js"
+}
